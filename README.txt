@@ -1,1 +1,0 @@
-NEUON Flask backend\n\nInstall: pip install -r requirements.txt\nRun: python app.py\n\nPrototype for virtual balances only. Do not connect to real-money deposits, withdrawals, or gambling.\n
